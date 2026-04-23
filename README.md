@@ -46,5 +46,5 @@ customers showing early churn signals with $187K combined historical spend.
 ---
 
 ## 📫 Connect with me
-[![LinkedIn](www.linkedin.com/in/shubham-kumar-5ab67b323)
-[![Email](https://img.shields.io/badge/Email-red?logo=gmail)](mailto:your-email)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](www.linkedin.com/in/shubham-kumar-5ab67b323)
+[![Email](https://img.shields.io/badge/Email-red?logo=gmail)](mailto:shubham01122003@gmail.com)
